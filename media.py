@@ -1,6 +1,6 @@
 import streamlit as st
 with st.sidebar:
-    st.image("Rj Pasin.webp", caption = "RJ Pasin")
+    st.image("Meme2.webp", caption = "RJ Pasin")
     st.write("Ngày sinh: April 10, 1993")
     st.write("Sinh ra ở United State")
     st.write("RJ Pasin là một nghệ sĩ âm nhạc người Mỹ và nhà sáng tạo nội dung nổi lên nhờ TikTok, Instagram và DouYin, nơi những ca khúc pha trộn các thể loại và chủ yếu dựa trên guitar của anh trở nên viral. Anh nổi tiếng với việc kết hợp metalcore, jersey drill, rap, R&B và các yếu tố điện tử trong các sản phẩm của mình.")
